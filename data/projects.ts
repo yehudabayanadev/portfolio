@@ -1,0 +1,48 @@
+import type { ProjectItem } from "@/types/portfolio";
+
+export const projectsData: ProjectItem[] = [
+  {
+    id: "task-queue-api",
+    name: "TaskPulse — Background Job API",
+    category: "Backend",
+    summary: "A lightweight task queue and REST API that processes email alerts and report exports in the background.",
+    problem: "Sending confirmation emails and generating CSV exports inside web requests made slow endpoints time out during busy hours.",
+    solution: "Moved slow tasks into a database-backed queue with retry limits, status tracking, and a simple dashboard view so web requests stay fast.",
+    techStack: ["Node.js", "Express", "PostgreSQL", "React", "Tailwind CSS"],
+    liveDemoUrl: "https://taskpulse-demo.example.com",
+    repoUrl: "https://github.com/danielcohen-dev/taskpulse-api",
+  },
+  {
+    id: "expense-split-tracker",
+    name: "FairShare — Group Expense Splitter",
+    category: "Full-Stack",
+    summary: "A simple web app for roommates and travel buddies to log shared bills and see who owes what.",
+    problem: "Tracking shared groceries, utilities, and trip costs in chat threads quickly gets messy and leads to math mistakes.",
+    solution: "Built a clean expense logger that calculates net balances automatically, supports unequal splits, and shows a clear settle-up summary.",
+    techStack: ["Next.js", "React", "Tailwind CSS", "SQLite"],
+    liveDemoUrl: "https://fairshare-demo.example.com",
+    repoUrl: "https://github.com/danielcohen-dev/fairshare-app",
+  },
+  {
+    id: "api-uptime-pinger",
+    name: "PingWatch — Endpoint Health Checker",
+    category: "Backend",
+    summary: "A small monitoring tool that checks public APIs on a schedule and records response times and downtime.",
+    problem: "Junior side projects often sleep or break silently without anyone noticing until a user reports an error.",
+    solution: "Created scheduled health checks with response-time logs, incident history, and status badges so issues show up right away.",
+    techStack: ["Node.js", "PostgreSQL", "GitHub Actions", "Tailwind CSS"],
+    liveDemoUrl: "https://pingwatch-demo.example.com",
+    repoUrl: "https://github.com/danielcohen-dev/pingwatch",
+  },
+  {
+    id: "snippet-vault-ui",
+    name: "CodeSnip — Personal Snippet Vault",
+    category: "Frontend",
+    summary: "A fast, searchable library of reusable SQL queries, shell commands, and JavaScript helpers.",
+    problem: "Searching old notes or past repos to find a helpful query or config snippet wastes time every week.",
+    solution: "Designed a clean card grid with tag filtering, instant search, and one-click copy buttons for everyday developer snippets.",
+    techStack: ["React", "Next.js", "JavaScript", "Tailwind CSS"],
+    liveDemoUrl: "https://codesnip-demo.example.com",
+    repoUrl: "https://github.com/danielcohen-dev/codesnip-vault",
+  },
+];
